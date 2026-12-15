@@ -1,0 +1,33 @@
+{
+  "version": 1,
+  "updated": "2026-12-15",
+  "cards": {
+    "chase_freedom_flex": {
+      "quarters": [
+        {
+          "quarter": "2026-Q4",
+          "categories": [
+            "groceries",
+            "dining"
+          ],
+          "activateBy": "2026-12-14",
+          "note": "Grocery stores (excluding Walmart, Target and warehouse clubs), dining, and American Red Cross donations. Up to $1,500 combined. Chase stacks dining with the everyday 3% for up to 7% this quarter; CardApt shows 5%. Verified on media.chase.com 2026-11-30."
+        }
+      ]
+    },
+    "discover_it_cash_back": {
+      "quarters": [
+        {
+          "quarter": "2026-Q4",
+          "categories": [
+            "entertainment",
+            "dining",
+            "utilities"
+          ],
+          "activateBy": "2026-12-31",
+          "note": "Restaurants, entertainment and utilities through Dec 31, 2026, on up to $1,500 when you activate. Discover doesn't state a separate deadline; Dec 31 is the end of the bonus, so activate before you shop. Verified on discover.com 2026-12-01."
+        }
+      ]
+    }
+  }
+}
