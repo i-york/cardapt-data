@@ -4,7 +4,7 @@ name: Check rotating.json
 # A failed run makes GitHub email the repo owner.
 on:
   push:
-    paths: ["rotating.json", "scripts/check.py", ".github/workflows/check.yml"]
+    paths: ["rotating.json", "scripts/check.py", "shortcuts/**", ".github/workflows/check.yml"]
   schedule:
     # The 25th of each quarter's last month (next quarter should be in by then).
     - cron: "0 15 25 3,6,9,12 *"
@@ -30,3 +30,13 @@ jobs:
           python3 scripts/check.py --dates \
             --url https://raw.githubusercontent.com/i-york/cardapt-data/main/rotating.json \
             ${{ github.event.inputs.today && format('--today {0}', github.event.inputs.today) || '' }}
+      - name: Shared shortcuts the app's "Add to Shortcuts" buttons open still exist on iCloud
+        run: |
+          set -e
+          for page in shortcuts/*/index.html; do
+            id=$(grep -o 'icloud.com/shortcuts/[0-9a-f]*' "$page" | head -1 | cut -d/ -f3)
+            test -n "$id" || { echo "No iCloud link in $page"; exit 1; }
+            name=$(curl -sf "https://www.icloud.com/shortcuts/api/records/$id" | python3 -c 'import json,sys;print(json.load(sys.stdin)["fields"]["name"]["value"])') \
+              || { echo "iCloud shortcut $id from $page is gone"; exit 1; }
+            echo "$page -> $id ($name) OK"
+          done
