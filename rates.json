@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated": "2026-12-22",
+  "updated": "2026-12-23",
   "cards": {
     "amex_gold": {
       "annualFee": 325,
@@ -18,7 +18,7 @@
       "choices": [],
       "subtitle": "$325 fee · 4x dining & groceries",
       "sourceURL": "https://www.americanexpress.com/us/credit-cards/card/gold-card/",
-      "checkedOn": "2026-12-01"
+      "checkedOn": "2026-12-22"
     },
     "amex_platinum": {
       "annualFee": 895,
@@ -141,7 +141,7 @@
       "subtitle": "$95 fee · 3x dining, groceries & streaming",
       "note": "Points can be worth more on some Chase Travel bookings (Points Boost).",
       "sourceURL": "https://creditcards.chase.com/rewards-credit-cards/sapphire/preferred",
-      "checkedOn": "2026-12-01"
+      "checkedOn": "2026-12-22"
     },
     "chase_sapphire_reserve": {
       "annualFee": 795,
@@ -161,7 +161,7 @@
       "subtitle": "$795 fee · 4x flights & hotels, 3x dining",
       "note": "Points can be worth more on some Chase Travel bookings (Points Boost).",
       "sourceURL": "https://creditcards.chase.com/rewards-credit-cards/sapphire/reserve",
-      "checkedOn": "2026-12-01"
+      "checkedOn": "2026-12-22"
     },
     "chase_freedom_unlimited": {
       "annualFee": 0,
@@ -180,7 +180,7 @@
       "subtitle": "1.5% back on everything · 3% dining & drugstores",
       "note": "Earns points: 1.5% = 1.5 points per $1. Points are worth more combined with a Sapphire card.",
       "sourceURL": "https://creditcards.chase.com/cash-back-credit-cards/freedom/unlimited",
-      "checkedOn": "2026-12-01"
+      "checkedOn": "2026-12-22"
     },
     "chase_freedom_flex": {
       "annualFee": 0,
@@ -197,7 +197,7 @@
       "subtitle": "5% rotating categories (activate each quarter) · 3% dining & drugstores",
       "note": "Rotating 5% categories must be activated every quarter.",
       "sourceURL": "https://creditcards.chase.com/cash-back-credit-cards/freedom/flex",
-      "checkedOn": "2026-12-01"
+      "checkedOn": "2026-12-22"
     },
     "chase_prime_visa": {
       "annualFee": 0,
@@ -216,7 +216,7 @@
       "choices": [],
       "subtitle": "Needs Prime · 5% at Amazon & Whole Foods",
       "sourceURL": "https://creditcards.chase.com/cash-back-credit-cards/amazon-prime-rewards",
-      "checkedOn": "2026-12-01"
+      "checkedOn": "2026-12-22"
     },
     "chase_amazon_visa": {
       "annualFee": 0,
@@ -235,7 +235,7 @@
       "choices": [],
       "subtitle": "No Prime needed · 3% at Amazon & Whole Foods",
       "sourceURL": "https://creditcards.chase.com/cash-back-credit-cards/amazon-prime-rewards",
-      "checkedOn": "2026-12-01"
+      "checkedOn": "2026-12-22"
     },
     "chase_united_explorer": {
       "annualFee": 150,
@@ -251,7 +251,7 @@
       "choices": [],
       "note": "$0 intro annual fee the first year, then $150.",
       "sourceURL": "https://creditcards.chase.com/travel-credit-cards/united/united-explorer",
-      "checkedOn": "2026-12-01"
+      "checkedOn": "2026-12-22"
     },
     "chase_southwest_plus": {
       "annualFee": 99,
@@ -268,7 +268,7 @@
       "choices": [],
       "note": "The gas and grocery cap resets on your account anniversary. If you reach it sooner, mark it reached above.",
       "sourceURL": "https://creditcards.chase.com/travel-credit-cards/southwest/plus",
-      "checkedOn": "2026-12-01"
+      "checkedOn": "2026-12-22"
     },
     "chase_marriott_boundless": {
       "annualFee": 95,
@@ -284,7 +284,7 @@
       "portalRates": [],
       "choices": [],
       "sourceURL": "https://creditcards.chase.com/travel-credit-cards/marriott-bonvoy/boundless",
-      "checkedOn": "2026-12-01"
+      "checkedOn": "2026-12-22"
     },
     "chase_ihg_premier": {
       "annualFee": 150,
@@ -303,7 +303,7 @@
       "portalRates": [],
       "choices": [],
       "sourceURL": "https://creditcards.chase.com/travel-credit-cards/ihg-rewards-club/premier",
-      "checkedOn": "2026-12-01"
+      "checkedOn": "2026-12-22"
     },
     "chase_world_of_hyatt": {
       "annualFee": 95,
@@ -320,7 +320,7 @@
       "portalRates": [],
       "choices": [],
       "sourceURL": "https://creditcards.chase.com/travel-credit-cards/world-of-hyatt-credit-card",
-      "checkedOn": "2026-12-01"
+      "checkedOn": "2026-12-22"
     },
     "citi_double_cash": {
       "annualFee": 0,
@@ -334,7 +334,7 @@
       "subtitle": "2% back on everything (1% buying, 1% paying)",
       "note": "1% when you buy plus 1% when you pay. Earned as ThankYou points worth 1 cent each.",
       "sourceURL": "https://www.citi.com/credit-cards/citi-double-cash-credit-card",
-      "checkedOn": "2026-12-01"
+      "checkedOn": "2026-12-22"
     },
     "citi_custom_cash": {
       "annualFee": 0,
@@ -367,7 +367,7 @@
       ],
       "choices": [],
       "sourceURL": "https://www.citi.com/credit-cards/citi-strata-premier-credit-card",
-      "checkedOn": "2026-12-01"
+      "checkedOn": "2026-12-22"
     },
     "citi_costco_anywhere": {
       "annualFee": 0,
@@ -386,7 +386,7 @@
       "choices": [],
       "note": "Requires a Costco membership. Rewards paid once a year as a certificate.",
       "sourceURL": "https://www.citi.com/credit-cards/citi-costco-anywhere-visa-credit-card",
-      "checkedOn": "2026-12-01"
+      "checkedOn": "2026-12-22"
     },
     "citi_aadvantage_platinum_select": {
       "annualFee": 99,
@@ -403,7 +403,7 @@
       "note": "$0 intro annual fee the first year, then $99.",
       "sourceURL": "https://www.citi.com/credit-cards/citi-aadvantage-platinum-elite-credit-card",
       "extraSourceURLs": ["https://www.citi.com/credit-cards/compare/view-all-credit-cards"],
-      "checkedOn": "2026-12-01"
+      "checkedOn": "2026-12-22"
     },
     "capital_one_venture_x": {
       "annualFee": 395,
@@ -418,7 +418,7 @@
       "choices": [],
       "subtitle": "$395 fee · 2x on everything",
       "sourceURL": "https://www.capitalone.com/credit-cards/venture-x/",
-      "checkedOn": "2026-12-01"
+      "checkedOn": "2026-12-22"
     },
     "capital_one_venture": {
       "annualFee": 95,
@@ -432,7 +432,7 @@
       "choices": [],
       "subtitle": "$95 fee · 2x on everything",
       "sourceURL": "https://www.capitalone.com/credit-cards/venture/",
-      "checkedOn": "2026-12-01"
+      "checkedOn": "2026-12-22"
     },
     "capital_one_savor": {
       "annualFee": 0,
@@ -451,7 +451,7 @@
       "choices": [],
       "subtitle": "3% dining, entertainment, streaming & groceries",
       "sourceURL": "https://www.capitalone.com/credit-cards/savor/",
-      "checkedOn": "2026-12-01"
+      "checkedOn": "2026-12-22"
     },
     "capital_one_quicksilver": {
       "annualFee": 0,
@@ -465,7 +465,7 @@
       "choices": [],
       "subtitle": "1.5% back on everything",
       "sourceURL": "https://www.capitalone.com/credit-cards/quicksilver/",
-      "checkedOn": "2026-12-01"
+      "checkedOn": "2026-12-22"
     },
     "discover_it_cash_back": {
       "annualFee": 0,
@@ -478,7 +478,7 @@
       "note": "Discover matches all cash back earned in your first year.",
       "sourceURL": "https://www.discover.com/credit-cards/cash-back/it-card.html",
       "extraSourceURLs": ["https://www.discover.com/credit-cards/cash-back/cashback-calendar.html"],
-      "checkedOn": "2026-12-01"
+      "checkedOn": "2026-12-22"
     },
     "discover_it_miles": {
       "annualFee": 0,
@@ -490,7 +490,7 @@
       "firstYear": { "payout": "year_end", "days": 365 },
       "note": "Discover matches all miles earned in your first year.",
       "sourceURL": "https://www.discover.com/credit-cards/travel/",
-      "checkedOn": "2026-12-01"
+      "checkedOn": "2026-12-22"
     },
     "bofa_customized_cash": {
       "annualFee": 0,
@@ -506,7 +506,7 @@
       ],
       "firstYear": { "payout": "as_you_go", "days": 365, "rate": 6, "choiceId": "choice_3pct", "openedFrom": "2025-06-01" },
       "sourceURL": "https://www.bankofamerica.com/credit-cards/products/cash-back-credit-card/",
-      "checkedOn": "2026-12-01"
+      "checkedOn": "2026-12-22"
     },
     "bofa_unlimited_cash": {
       "annualFee": 0,
@@ -519,7 +519,7 @@
       "subtitle": "1.5% cash back on everything",
       "note": "Preferred Rewards members earn more.",
       "sourceURL": "https://www.bankofamerica.com/credit-cards/products/unlimited-cash-back-credit-card/",
-      "checkedOn": "2026-12-01"
+      "checkedOn": "2026-12-22"
     },
     "bofa_travel_rewards": {
       "annualFee": 0,
@@ -531,7 +531,7 @@
       "subtitle": "1.5 points per $1 on everything",
       "note": "Preferred Rewards members earn more.",
       "sourceURL": "https://www.bankofamerica.com/credit-cards/products/travel-rewards-credit-card/",
-      "checkedOn": "2026-12-01"
+      "checkedOn": "2026-12-22"
     },
     "wells_fargo_active_cash": {
       "annualFee": 0,
@@ -541,7 +541,7 @@
       "portalRates": [],
       "choices": [],
       "sourceURL": "https://creditcards.wellsfargo.com/active-cash-credit-card/",
-      "checkedOn": "2026-12-01"
+      "checkedOn": "2026-12-22"
     },
     "wells_fargo_autograph": {
       "annualFee": 0,
@@ -559,7 +559,7 @@
       "portalRates": [],
       "choices": [],
       "sourceURL": "https://creditcards.wellsfargo.com/autograph-visa-credit-card/",
-      "checkedOn": "2026-12-01"
+      "checkedOn": "2026-12-22"
     },
     "us_bank_altitude_go": {
       "annualFee": 0,
@@ -575,7 +575,7 @@
       "portalRates": [],
       "choices": [],
       "sourceURL": "https://www.usbank.com/credit-cards/altitude-go-visa-signature-credit-card.html",
-      "checkedOn": "2026-12-01"
+      "checkedOn": "2026-12-22"
     },
     "us_bank_cash_plus": {
       "annualFee": 0,
@@ -590,7 +590,7 @@
         { "id": "choice_2pct", "mode": "user_choice", "rate": 2, "pick": 1, "options": ["gas", "groceries", "dining"], "defaultPick": [], "cap": null, "note": "Choose one each quarter: groceries, restaurants, or gas and EV charging. Groceries and gas exclude discount stores, supercenters and wholesale clubs." }
       ],
       "sourceURL": "https://www.usbank.com/credit-cards/cash-plus-visa-signature-credit-card.html",
-      "checkedOn": "2026-12-01"
+      "checkedOn": "2026-12-22"
     },
     "apple_card": {
       "annualFee": 0,
@@ -607,7 +607,7 @@
       "note": "2% with Apple Pay, 1% with the titanium card or card number.",
       "sourceURL": "https://www.apple.com/apple-card/",
       "extraSourceURLs": ["https://support.apple.com/en-us/120400"],
-      "checkedOn": "2026-12-01"
+      "checkedOn": "2026-12-22"
     }
   }
 }
