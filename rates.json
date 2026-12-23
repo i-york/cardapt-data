@@ -33,7 +33,7 @@
       "choices": [],
       "subtitle": "$895 fee · 5x flights",
       "sourceURL": "https://www.americanexpress.com/us/credit-cards/card/platinum/",
-      "checkedOn": "2026-12-01"
+      "checkedOn": "2026-12-22"
     },
     "amex_blue_cash_preferred": {
       "annualFee": 95,
@@ -50,7 +50,7 @@
       "subtitle": "$95 fee · 6% groceries & streaming",
       "note": "$0 intro annual fee the first year, then $95.",
       "sourceURL": "https://www.americanexpress.com/us/credit-cards/card/blue-cash-preferred/",
-      "checkedOn": "2026-12-01"
+      "checkedOn": "2026-12-22"
     },
     "amex_blue_cash_everyday": {
       "annualFee": 0,
@@ -65,7 +65,7 @@
       "choices": [],
       "subtitle": "No annual fee · 3% groceries, online shopping & gas",
       "sourceURL": "https://www.americanexpress.com/us/credit-cards/card/blue-cash-everyday/",
-      "checkedOn": "2026-12-01"
+      "checkedOn": "2026-12-22"
     },
     "amex_delta_gold": {
       "annualFee": 150,
@@ -81,7 +81,7 @@
       "choices": [],
       "note": "$0 intro annual fee the first year, then $150.",
       "sourceURL": "https://www.americanexpress.com/us/credit-cards/card/delta-skymiles-gold-american-express-card/",
-      "checkedOn": "2026-12-01"
+      "checkedOn": "2026-12-22"
     },
     "amex_hilton_honors": {
       "annualFee": 0,
@@ -98,7 +98,7 @@
       "choices": [],
       "subtitle": "No annual fee · 7x at Hilton",
       "sourceURL": "https://www.americanexpress.com/us/credit-cards/card/hilton-honors/",
-      "checkedOn": "2026-12-01"
+      "checkedOn": "2026-12-22"
     },
     "amex_hilton_surpass": {
       "annualFee": 150,
@@ -116,7 +116,7 @@
       "choices": [],
       "subtitle": "$150 fee · 12x at Hilton",
       "sourceURL": "https://www.americanexpress.com/us/credit-cards/card/hilton-honors-surpass/",
-      "checkedOn": "2026-12-01"
+      "checkedOn": "2026-12-22"
     },
     "chase_sapphire_preferred": {
       "annualFee": 95,
