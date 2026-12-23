@@ -6,7 +6,7 @@
   python3 scripts/check_rates.py rates.json --fresh                  # plus: was every card checked in the last 35 days?
   python3 scripts/check_rates.py --url URL [--fresh]                 # the public file the app downloads
 """
-import argparse, datetime, json, re, sys, urllib.parse, urllib.request
+import argparse, datetime, json, re, sys, urllib.parse, urllib.request, zoneinfo
 from pathlib import Path
 
 REFERENCE = json.loads((Path(__file__).resolve().parent.parent / "rates-reference.json").read_text(encoding="utf-8"))
@@ -17,6 +17,8 @@ DOMAINS = ("americanexpress.com", "chase.com", "citi.com", "capitalone.com", "di
            "wellsfargo.com", "apple.com", "thankyou.com")
 MAX_BYTES, MAX_RATE, MAX_FEE, MAX_TEXT = 128 * 1024, 20, 2000, 300
 FRESH_DAYS = 35
+# Cards whose bank no longer publishes their rates, so they can't be rechecked. They keep their last known rates.
+UNPUBLISHED = {"citi_custom_cash"}  # Closed to new applicants May 28, 2026 (citi.com).
 MAX_CHANGED_CARDS = 8
 
 TOP = {"annualFee", "baseRate", "baseRateConditions", "categoryRates", "merchantRates", "portalRates", "choices", "firstYear",
@@ -32,6 +34,10 @@ NEEDED = {
     "categoryRates": {"category", "rate"}, "merchantRates": {"merchants", "rate"}, "portalRates": {"portal", "categories", "rate"},
     "choices": {"id", "mode", "rate", "pick", "options", "defaultPick"},
 }
+
+
+def new_york_today():
+    return datetime.datetime.now(zoneinfo.ZoneInfo("America/New_York")).date().isoformat()
 
 
 def is_number(x):
@@ -211,7 +217,7 @@ def check_change(new, old):
         problems.append(f"{changed} cards changed rates at once (limit {MAX_CHANGED_CARDS})")
     if new["updated"] < old["updated"]:
         problems.append("\"updated\" went backwards; the app would ignore the file")
-    if new["cards"] != old["cards"] and new["updated"] == old["updated"] and new["updated"] != datetime.date.today().isoformat():
+    if new["cards"] != old["cards"] and new["updated"] == old["updated"] and new["updated"] < new_york_today():
         problems.append("the cards changed but \"updated\" didn't")
     return problems
 
@@ -240,7 +246,7 @@ def main():
         problems += check_change(json.loads(raw), previous)
     if not problems and args.fresh:
         limit = (today - datetime.timedelta(days=FRESH_DAYS)).isoformat()
-        stale = [f"{i} ({c['checkedOn']})" for i, c in json.loads(raw)["cards"].items() if c["checkedOn"] < limit]
+        stale = [f"{i} ({c['checkedOn']})" for i, c in json.loads(raw)["cards"].items() if c["checkedOn"] < limit and i not in UNPUBLISHED]
         if stale:
             problems.append(f"not checked in the last {FRESH_DAYS} days: {', '.join(stale)}")
     for p in problems:
