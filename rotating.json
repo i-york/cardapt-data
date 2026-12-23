@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated": "2026-12-15",
+  "updated": "2026-12-23",
   "cards": {
     "chase_freedom_flex": {
       "quarters": [
@@ -40,10 +40,11 @@
           "quarter": "2027-Q1",
           "categories": [
             "groceries",
-            "home_improvement"
+            "home_improvement",
+            "department_stores"
           ],
           "activateBy": "2027-03-31",
-          "note": "Grocery stores (excluding Walmart and Target), home improvement stores and department stores, Jan 1 – Mar 31, 2027, on up to $1,500 combined when you activate. CardApt has no department-store category, so only the first two are listed. Discover doesn't state a separate deadline; activate before you shop. Verified on capitalone.com newsroom (Discover's owner) 2026-12-15."
+          "note": "Grocery stores (excluding Walmart and Target), home improvement stores and department stores, Jan 1 – Mar 31, 2027, on up to $1,500 combined when you activate. Discover doesn't state a separate deadline; activate before you shop. Verified on capitalone.com newsroom (Discover's owner) 2026-12-15."
         }
       ]
     }

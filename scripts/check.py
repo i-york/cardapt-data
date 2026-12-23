@@ -9,6 +9,7 @@ import argparse, datetime, json, re, sys, urllib.request
 CARDS = {"chase_freedom_flex", "discover_it_cash_back"}
 CATEGORIES = {"dining", "groceries", "gas", "ev_charging", "travel", "airfare", "hotels", "car_rental", "transit",
               "streaming", "drugstores", "online_retail", "wholesale_clubs", "superstores", "home_improvement",
+              "department_stores", "electronics", "sporting_goods", "furniture", "clothing",
               "entertainment", "phone_plans", "utilities", "fitness"}
 MAX_BYTES = 64 * 1024
 

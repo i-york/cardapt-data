@@ -38,10 +38,12 @@ time, or a second page of the same bank, and confirm it says the same.
 - When a rate's stated end date has passed and the bank no longer shows it, remove the rate and report it as a change.
 - Never add or remove a card or a `choices` id: the app needs an update for that. Report it.
 - A higher rate for new accounts goes in `firstYear`: {"payout": "as_you_go", "days": N, "rate": the total rate, "choiceId" if it
-  raises a choice, "openedFrom"/"openedThrough" dates if the terms limit who gets it}. It can only raise the base rate or one
+  raises a choice, "limit" if it covers only so many dollars of spending in all, "openedFrom"/"openedThrough" dates if the terms limit who gets it}. It can only raise the base rate or one
   choice; report anything else. If the bank stops offering one, keep it for people who already have it by setting `openedThrough`
   to the last day it is known to have been offered; don't delete it. A match paid at the end of the year is {"payout": "year_end",
   "days": 365}, and the card's `note` must say it with the words "first year".
+- U.S. Bank Cash+ clothing counts only at the chains on its sample merchants page. If a store list there changes, report it: the
+  stores are in the app.
 - If `subtitle` or `note` states a value you changed, update it too: short, plain and factual.
 - Set `checkedOn` to today (New York date) for every card whose earn rates you read and compared in full, changed or not. If only
   the annual fee can't be found, the card counts as checked, but name it in the report. If any card was edited, `checkedOn`

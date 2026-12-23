@@ -132,11 +132,13 @@ def check_card(card_id, card, today):
         say(f"choices must be exactly {CARDS[card_id]['choices']} (the user's picks refer to them; a new one needs an app update)")
     bonus = card.get("firstYear")
     if bonus is not None:
-        if not isinstance(bonus, dict) or bonus.keys() - {"payout", "days", "rate", "choiceId", "openedFrom", "openedThrough"}:
+        if not isinstance(bonus, dict) or bonus.keys() - {"payout", "days", "rate", "choiceId", "openedFrom", "openedThrough", "limit"}:
             say("firstYear has unknown fields")
         else:
             if type(bonus.get("days")) is not int or not 1 <= bonus["days"] <= 1100:
                 say("firstYear: days must be a whole number from 1")
+            if "limit" in bonus and (not is_number(bonus["limit"]) or bonus["limit"] <= 0):
+                say("firstYear: limit must be above 0")
             for key in ("openedFrom", "openedThrough"):
                 if key in bonus and not is_date(bonus[key]):
                     say(f"firstYear: {key} must be a date")

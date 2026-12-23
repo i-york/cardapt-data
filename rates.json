@@ -325,8 +325,9 @@
       ],
       "portalRates": [],
       "choices": [],
+      "firstYear": { "payout": "as_you_go", "days": 181, "rate": 2, "limit": 15000 },
       "sourceURL": "https://creditcards.chase.com/travel-credit-cards/world-of-hyatt-credit-card",
-      "checkedOn": "2026-12-22"
+      "checkedOn": "2026-12-23"
     },
     "citi_double_cash": {
       "annualFee": 0,
@@ -595,11 +596,12 @@
         { "portal": "U.S. Bank Rewards Travel Center", "categories": ["travel"], "rate": 5, "note": "Prepaid flights, hotels and car rentals." }
       ],
       "choices": [
-        { "id": "choice_5pct", "mode": "user_choice", "rate": 5, "pick": 2, "options": ["utilities", "streaming", "phone_plans", "entertainment", "transit", "fitness", "dining"], "defaultPick": [], "cap": { "amount": 2000, "period": "quarter", "rateAfter": 1 }, "note": "Choose two categories each quarter; enrollment required. Here, 'dining' means fast food only." },
+        { "id": "choice_5pct", "mode": "user_choice", "rate": 5, "pick": 2, "options": ["utilities", "streaming", "phone_plans", "entertainment", "transit", "fitness", "dining", "department_stores", "electronics", "sporting_goods", "furniture", "clothing"], "defaultPick": [], "cap": { "amount": 2000, "period": "quarter", "rateAfter": 1 }, "note": "Choose two categories each quarter; enrollment required. Dining means fast food only, entertainment means movie theaters only, and clothing means 13 chains, such as Gap, Old Navy and J.Crew." },
         { "id": "choice_2pct", "mode": "user_choice", "rate": 2, "pick": 1, "options": ["gas", "groceries", "dining"], "defaultPick": [], "cap": null, "note": "Choose one each quarter: groceries, restaurants, or gas and EV charging. Groceries and gas exclude discount stores, supercenters and wholesale clubs." }
       ],
       "sourceURL": "https://www.usbank.com/credit-cards/cash-plus-visa-signature-credit-card.html",
-      "checkedOn": "2026-12-22"
+      "extraSourceURLs": ["https://cashplus.usbank.com/cash-plus/samplemerchants"],
+      "checkedOn": "2026-12-23"
     },
     "apple_card": {
       "annualFee": 0,
