@@ -1,0 +1,613 @@
+{
+  "version": 1,
+  "updated": "2026-12-22",
+  "cards": {
+    "amex_gold": {
+      "annualFee": 325,
+      "baseRate": 1,
+      "categoryRates": [
+        { "category": "dining", "rate": 4, "cap": { "amount": 50000, "period": "year", "rateAfter": 1 }, "note": "Restaurants worldwide, incl. takeout and delivery in the U.S." },
+        { "category": "groceries", "rate": 4, "conditions": ["us_only"], "cap": { "amount": 25000, "period": "year", "rateAfter": 1 }, "note": "Supermarkets. Excludes superstores and warehouse clubs." },
+        { "category": "airfare", "rate": 3, "conditions": ["booked_direct"], "note": "With the airline or on AmexTravel.com." }
+      ],
+      "merchantRates": [],
+      "portalRates": [
+        { "portal": "AmexTravel.com", "categories": ["hotels"], "rate": 5, "note": "Prepaid hotels." },
+        { "portal": "AmexTravel.com", "categories": ["car_rental"], "rate": 2, "note": "Prepaid car rentals and cruises." }
+      ],
+      "choices": [],
+      "subtitle": "$325 fee · 4x dining & groceries",
+      "sourceURL": "https://www.americanexpress.com/us/credit-cards/card/gold-card/",
+      "checkedOn": "2026-12-01"
+    },
+    "amex_platinum": {
+      "annualFee": 895,
+      "baseRate": 1,
+      "categoryRates": [
+        { "category": "airfare", "rate": 5, "conditions": ["booked_direct"], "cap": { "amount": 500000, "period": "year", "rateAfter": 1 }, "note": "With the airline or on AmexTravel.com." }
+      ],
+      "merchantRates": [],
+      "portalRates": [
+        { "portal": "AmexTravel.com", "categories": ["hotels"], "rate": 5, "note": "Prepaid hotels, incl. Fine Hotels + Resorts and The Hotel Collection." }
+      ],
+      "choices": [],
+      "subtitle": "$895 fee · 5x flights",
+      "sourceURL": "https://www.americanexpress.com/us/credit-cards/card/platinum/",
+      "checkedOn": "2026-12-01"
+    },
+    "amex_blue_cash_preferred": {
+      "annualFee": 95,
+      "baseRate": 1,
+      "categoryRates": [
+        { "category": "groceries", "rate": 6, "conditions": ["us_only"], "cap": { "amount": 6000, "period": "year", "rateAfter": 1 }, "note": "Supermarkets. Excludes superstores and warehouse clubs." },
+        { "category": "streaming", "rate": 6, "conditions": ["us_only", "select_merchants"] },
+        { "category": "gas", "rate": 3, "conditions": ["us_only"] },
+        { "category": "transit", "rate": 3, "note": "Taxis, rideshare, parking, tolls, trains, buses." }
+      ],
+      "merchantRates": [],
+      "portalRates": [],
+      "choices": [],
+      "subtitle": "$95 fee · 6% groceries & streaming",
+      "note": "$0 intro annual fee the first year, then $95.",
+      "sourceURL": "https://www.americanexpress.com/us/credit-cards/card/blue-cash-preferred/",
+      "checkedOn": "2026-12-01"
+    },
+    "amex_blue_cash_everyday": {
+      "annualFee": 0,
+      "baseRate": 1,
+      "categoryRates": [
+        { "category": "groceries", "rate": 3, "conditions": ["us_only"], "cap": { "amount": 6000, "period": "year", "rateAfter": 1 }, "note": "Supermarkets." },
+        { "category": "online_retail", "rate": 3, "conditions": ["us_only", "online_only"], "cap": { "amount": 6000, "period": "year", "rateAfter": 1 } },
+        { "category": "gas", "rate": 3, "conditions": ["us_only"], "cap": { "amount": 6000, "period": "year", "rateAfter": 1 }, "note": "Each 3% category has its own cap." }
+      ],
+      "merchantRates": [],
+      "portalRates": [],
+      "choices": [],
+      "subtitle": "No annual fee · 3% groceries, online shopping & gas",
+      "sourceURL": "https://www.americanexpress.com/us/credit-cards/card/blue-cash-everyday/",
+      "checkedOn": "2026-12-01"
+    },
+    "amex_delta_gold": {
+      "annualFee": 150,
+      "baseRate": 1,
+      "categoryRates": [
+        { "category": "dining", "rate": 2, "note": "Restaurants worldwide, incl. takeout and delivery in the U.S." },
+        { "category": "groceries", "rate": 2, "conditions": ["us_only"], "note": "Supermarkets." }
+      ],
+      "merchantRates": [
+        { "merchants": ["delta"], "rate": 2, "note": "Purchases made directly with Delta." }
+      ],
+      "portalRates": [],
+      "choices": [],
+      "note": "$0 intro annual fee the first year, then $150.",
+      "sourceURL": "https://www.americanexpress.com/us/credit-cards/card/delta-skymiles-gold-american-express-card/",
+      "checkedOn": "2026-12-01"
+    },
+    "amex_hilton_honors": {
+      "annualFee": 0,
+      "baseRate": 3,
+      "categoryRates": [
+        { "category": "dining", "rate": 5, "conditions": ["us_only"], "note": "Restaurants, incl. takeout and delivery." },
+        { "category": "groceries", "rate": 5, "conditions": ["us_only"], "note": "Supermarkets." },
+        { "category": "gas", "rate": 5, "conditions": ["us_only"] }
+      ],
+      "merchantRates": [
+        { "merchants": ["hilton"], "rate": 7, "note": "Purchases made directly with Hilton hotels and resorts." }
+      ],
+      "portalRates": [],
+      "choices": [],
+      "subtitle": "No annual fee · 7x at Hilton",
+      "sourceURL": "https://www.americanexpress.com/us/credit-cards/card/hilton-honors/",
+      "checkedOn": "2026-12-01"
+    },
+    "amex_hilton_surpass": {
+      "annualFee": 150,
+      "baseRate": 3,
+      "categoryRates": [
+        { "category": "dining", "rate": 6, "conditions": ["us_only"], "note": "Restaurants, incl. takeout and delivery." },
+        { "category": "groceries", "rate": 6, "conditions": ["us_only"], "note": "Supermarkets." },
+        { "category": "gas", "rate": 6, "conditions": ["us_only"] },
+        { "category": "online_retail", "rate": 4, "conditions": ["us_only", "online_only"] }
+      ],
+      "merchantRates": [
+        { "merchants": ["hilton"], "rate": 12, "note": "Purchases made directly with Hilton hotels and resorts." }
+      ],
+      "portalRates": [],
+      "choices": [],
+      "subtitle": "$150 fee · 12x at Hilton",
+      "sourceURL": "https://www.americanexpress.com/us/credit-cards/card/hilton-honors-surpass/",
+      "checkedOn": "2026-12-01"
+    },
+    "chase_sapphire_preferred": {
+      "annualFee": 95,
+      "baseRate": 1,
+      "categoryRates": [
+        { "category": "dining", "rate": 3, "note": "Restaurants, incl. takeout and delivery." },
+        { "category": "groceries", "rate": 3, "conditions": ["online_only"], "note": "Excludes Target, Walmart and wholesale clubs." },
+        { "category": "gas", "rate": 3, "note": "Incl. Costco gas. No cap." },
+        { "category": "ev_charging", "rate": 3, "note": "No cap." },
+        { "category": "streaming", "rate": 3, "conditions": ["select_merchants"], "note": "Major services, e.g. Netflix, Hulu, Spotify." },
+        { "category": "travel", "rate": 2, "note": "Airfare, hotels and other travel not booked via Chase Travel." },
+        { "category": "transit", "rate": 2, "note": "Taxis, rideshare, trains, buses, parking, tolls." }
+      ],
+      "merchantRates": [
+        { "merchants": ["lyft"], "rate": 5, "onOffers": true, "note": "Limited-time offer." },
+        { "merchants": ["airbnb"], "rate": 3, "note": "Includes Vrbo." }
+      ],
+      "portalRates": [
+        { "portal": "Chase Travel", "categories": ["travel"], "rate": 5 }
+      ],
+      "choices": [],
+      "subtitle": "$95 fee · 3x dining, groceries & streaming",
+      "note": "Points can be worth more on some Chase Travel bookings (Points Boost).",
+      "sourceURL": "https://creditcards.chase.com/rewards-credit-cards/sapphire/preferred",
+      "checkedOn": "2026-12-01"
+    },
+    "chase_sapphire_reserve": {
+      "annualFee": 795,
+      "baseRate": 1,
+      "categoryRates": [
+        { "category": "airfare", "rate": 4, "conditions": ["booked_direct"] },
+        { "category": "hotels", "rate": 4, "conditions": ["booked_direct"] },
+        { "category": "dining", "rate": 3, "note": "Restaurants worldwide." }
+      ],
+      "merchantRates": [
+        { "merchants": ["lyft"], "rate": 5, "onOffers": true, "note": "Lyft rides. Limited-time offer. Taxis, trains and parking earn 1x." }
+      ],
+      "portalRates": [
+        { "portal": "Chase Travel", "categories": ["travel"], "rate": 8, "note": "Incl. The Edit hotels." }
+      ],
+      "choices": [],
+      "subtitle": "$795 fee · 4x flights & hotels, 3x dining",
+      "note": "Points can be worth more on some Chase Travel bookings (Points Boost).",
+      "sourceURL": "https://creditcards.chase.com/rewards-credit-cards/sapphire/reserve",
+      "checkedOn": "2026-12-01"
+    },
+    "chase_freedom_unlimited": {
+      "annualFee": 0,
+      "baseRate": 1.5,
+      "categoryRates": [
+        { "category": "dining", "rate": 3, "note": "Restaurants, incl. takeout and delivery." },
+        { "category": "drugstores", "rate": 3 }
+      ],
+      "merchantRates": [
+        { "merchants": ["lyft"], "rate": 2, "onOffers": true, "note": "Rides bought in the Lyft app. Limited-time offer." }
+      ],
+      "portalRates": [
+        { "portal": "Chase Travel", "categories": ["travel"], "rate": 5 }
+      ],
+      "choices": [],
+      "subtitle": "1.5% back on everything · 3% dining & drugstores",
+      "note": "Earns points: 1.5% = 1.5 points per $1. Points are worth more combined with a Sapphire card.",
+      "sourceURL": "https://creditcards.chase.com/cash-back-credit-cards/freedom/unlimited",
+      "checkedOn": "2026-12-01"
+    },
+    "chase_freedom_flex": {
+      "annualFee": 0,
+      "baseRate": 1,
+      "categoryRates": [
+        { "category": "dining", "rate": 3, "note": "Restaurants, incl. takeout and delivery." },
+        { "category": "drugstores", "rate": 3 }
+      ],
+      "merchantRates": [],
+      "portalRates": [
+        { "portal": "Chase Travel", "categories": ["travel"], "rate": 5 }
+      ],
+      "choices": [],
+      "subtitle": "5% rotating categories (activate each quarter) · 3% dining & drugstores",
+      "note": "Rotating 5% categories must be activated every quarter.",
+      "sourceURL": "https://creditcards.chase.com/cash-back-credit-cards/freedom/flex",
+      "checkedOn": "2026-12-01"
+    },
+    "chase_prime_visa": {
+      "annualFee": 0,
+      "baseRate": 1,
+      "categoryRates": [
+        { "category": "dining", "rate": 2 },
+        { "category": "gas", "rate": 2 },
+        { "category": "transit", "rate": 2, "note": "Local transit and commuting, incl. rideshare." }
+      ],
+      "merchantRates": [
+        { "merchants": ["amazon", "amazon_fresh", "whole_foods_market"], "rate": 5, "conditions": ["requires_membership"], "note": "3% without Prime." }
+      ],
+      "portalRates": [
+        { "portal": "Chase Travel", "categories": ["travel"], "rate": 5 }
+      ],
+      "choices": [],
+      "subtitle": "Needs Prime · 5% at Amazon & Whole Foods",
+      "sourceURL": "https://creditcards.chase.com/cash-back-credit-cards/amazon-prime-rewards",
+      "checkedOn": "2026-12-01"
+    },
+    "chase_amazon_visa": {
+      "annualFee": 0,
+      "baseRate": 1,
+      "categoryRates": [
+        { "category": "dining", "rate": 2 },
+        { "category": "gas", "rate": 2 },
+        { "category": "transit", "rate": 2, "note": "Local transit and commuting, incl. rideshare." }
+      ],
+      "merchantRates": [
+        { "merchants": ["amazon", "amazon_fresh", "whole_foods_market"], "rate": 3 }
+      ],
+      "portalRates": [
+        { "portal": "Chase Travel", "categories": ["travel"], "rate": 3 }
+      ],
+      "choices": [],
+      "subtitle": "No Prime needed · 3% at Amazon & Whole Foods",
+      "sourceURL": "https://creditcards.chase.com/cash-back-credit-cards/amazon-prime-rewards",
+      "checkedOn": "2026-12-01"
+    },
+    "chase_united_explorer": {
+      "annualFee": 150,
+      "baseRate": 1,
+      "categoryRates": [
+        { "category": "dining", "rate": 2, "note": "Restaurants, incl. delivery." },
+        { "category": "hotels", "rate": 2, "conditions": ["booked_direct"] }
+      ],
+      "merchantRates": [
+        { "merchants": ["united"], "rate": 3, "note": "United purchases, incl. tickets. Excludes discount travel sites and packages." }
+      ],
+      "portalRates": [],
+      "choices": [],
+      "note": "$0 intro annual fee the first year, then $150.",
+      "sourceURL": "https://creditcards.chase.com/travel-credit-cards/united/united-explorer",
+      "checkedOn": "2026-12-01"
+    },
+    "chase_southwest_plus": {
+      "annualFee": 99,
+      "baseRate": 1,
+      "categoryRates": [
+        { "category": "gas", "rate": 2, "cap": { "amount": 5000, "period": "year", "rateAfter": 1, "sharedWith": ["groceries"] }, "note": "Cap shared with groceries. Your year starts on your account anniversary." },
+        { "category": "groceries", "rate": 2, "cap": { "amount": 5000, "period": "year", "rateAfter": 1, "sharedWith": ["gas"] }, "note": "Cap shared with gas. Your year starts on your account anniversary." }
+      ],
+      "merchantRates": [
+        { "merchants": ["southwest"], "rate": 2, "note": "Purchases made directly with Southwest Airlines." },
+        { "merchants": ["lyft"], "rate": 2, "onOffers": true, "note": "In the Lyft app. Limited-time offer." }
+      ],
+      "portalRates": [],
+      "choices": [],
+      "note": "The gas and grocery cap resets on your account anniversary. If you reach it sooner, mark it reached above.",
+      "sourceURL": "https://creditcards.chase.com/travel-credit-cards/southwest/plus",
+      "checkedOn": "2026-12-01"
+    },
+    "chase_marriott_boundless": {
+      "annualFee": 95,
+      "baseRate": 2,
+      "categoryRates": [
+        { "category": "groceries", "rate": 3, "cap": { "amount": 6000, "period": "year", "rateAfter": 2, "sharedWith": ["gas", "dining"] }, "note": "Cap shared with gas and dining. The year ends with your December statement." },
+        { "category": "gas", "rate": 3, "cap": { "amount": 6000, "period": "year", "rateAfter": 2, "sharedWith": ["groceries", "dining"] }, "note": "Cap shared with groceries and dining." },
+        { "category": "dining", "rate": 3, "cap": { "amount": 6000, "period": "year", "rateAfter": 2, "sharedWith": ["groceries", "gas"] }, "note": "Cap shared with groceries and gas." }
+      ],
+      "merchantRates": [
+        { "merchants": ["marriott"], "rate": 6, "note": "Hotels in Marriott Bonvoy." }
+      ],
+      "portalRates": [],
+      "choices": [],
+      "sourceURL": "https://creditcards.chase.com/travel-credit-cards/marriott-bonvoy/boundless",
+      "checkedOn": "2026-12-01"
+    },
+    "chase_ihg_premier": {
+      "annualFee": 150,
+      "baseRate": 3,
+      "categoryRates": [
+        { "category": "airfare", "rate": 5, "conditions": ["booked_direct"] },
+        { "category": "car_rental", "rate": 5 },
+        { "category": "dining", "rate": 5, "note": "Restaurants, incl. takeout and delivery." },
+        { "category": "groceries", "rate": 5 },
+        { "category": "gas", "rate": 5 },
+        { "category": "travel", "rate": 3 }
+      ],
+      "merchantRates": [
+        { "merchants": ["ihg"], "rate": 10, "note": "Hotels in IHG One Rewards." }
+      ],
+      "portalRates": [],
+      "choices": [],
+      "sourceURL": "https://creditcards.chase.com/travel-credit-cards/ihg-rewards-club/premier",
+      "checkedOn": "2026-12-01"
+    },
+    "chase_world_of_hyatt": {
+      "annualFee": 95,
+      "baseRate": 1,
+      "categoryRates": [
+        { "category": "dining", "rate": 2 },
+        { "category": "airfare", "rate": 2, "conditions": ["booked_direct"] },
+        { "category": "transit", "rate": 2, "note": "Taxis, mass transit, tolls, parking, rideshare." },
+        { "category": "fitness", "rate": 2, "note": "Gyms and fitness clubs." }
+      ],
+      "merchantRates": [
+        { "merchants": ["hyatt"], "rate": 4, "note": "Purchases at Hyatt hotels." }
+      ],
+      "portalRates": [],
+      "choices": [],
+      "sourceURL": "https://creditcards.chase.com/travel-credit-cards/world-of-hyatt-credit-card",
+      "checkedOn": "2026-12-01"
+    },
+    "citi_double_cash": {
+      "annualFee": 0,
+      "baseRate": 2,
+      "categoryRates": [],
+      "merchantRates": [],
+      "portalRates": [
+        { "portal": "Citi Travel", "categories": ["hotels", "car_rental", "entertainment"], "rate": 5 }
+      ],
+      "choices": [],
+      "subtitle": "2% back on everything (1% buying, 1% paying)",
+      "note": "1% when you buy plus 1% when you pay. Earned as ThankYou points worth 1 cent each.",
+      "sourceURL": "https://www.citi.com/credit-cards/citi-double-cash-credit-card",
+      "checkedOn": "2026-12-01"
+    },
+    "citi_custom_cash": {
+      "annualFee": 0,
+      "baseRate": 1,
+      "categoryRates": [],
+      "merchantRates": [],
+      "portalRates": [],
+      "choices": [
+        { "id": "top_category", "mode": "auto_top_category", "rate": 5, "pick": 1, "options": ["dining", "gas", "ev_charging", "groceries", "travel", "transit", "streaming", "drugstores", "home_improvement", "fitness", "entertainment"], "defaultPick": [], "cap": { "amount": 500, "period": "billing_cycle", "rateAfter": 1 }, "note": "5% goes to your top spending category each billing cycle. Pick the one you expect to be highest." }
+      ],
+      "subtitle": "5% in your top category each cycle, up to $500",
+      "note": "Closed to new applicants. Rates not confirmed; check with Citi.",
+      "sourceURL": "https://www.citi.com/credit-cards/citi-custom-cash-credit-card",
+      "checkedOn": "2026-12-01"
+    },
+    "citi_strata_premier": {
+      "annualFee": 95,
+      "baseRate": 1,
+      "categoryRates": [
+        { "category": "airfare", "rate": 3 },
+        { "category": "hotels", "rate": 3 },
+        { "category": "dining", "rate": 3 },
+        { "category": "groceries", "rate": 3 },
+        { "category": "gas", "rate": 3 },
+        { "category": "ev_charging", "rate": 3 }
+      ],
+      "merchantRates": [],
+      "portalRates": [
+        { "portal": "CitiTravel.com", "categories": ["hotels", "car_rental", "entertainment"], "rate": 10 }
+      ],
+      "choices": [],
+      "sourceURL": "https://www.citi.com/credit-cards/citi-strata-premier-credit-card",
+      "checkedOn": "2026-12-01"
+    },
+    "citi_costco_anywhere": {
+      "annualFee": 0,
+      "baseRate": 1,
+      "categoryRates": [
+        { "category": "gas", "rate": 4, "cap": { "amount": 7000, "period": "year", "rateAfter": 1, "sharedWith": ["ev_charging"] }, "note": "Excludes other warehouse clubs, superstores, supermarkets. Cap shared with EV charging." },
+        { "category": "ev_charging", "rate": 4, "cap": { "amount": 7000, "period": "year", "rateAfter": 1, "sharedWith": ["gas"] }, "note": "Cap shared with gas." },
+        { "category": "dining", "rate": 3 },
+        { "category": "travel", "rate": 3 }
+      ],
+      "merchantRates": [
+        { "merchants": ["costco_gas"], "rate": 5, "cap": { "amount": 7000, "period": "year", "rateAfter": 1, "sharedWith": ["gas", "ev_charging"] } },
+        { "merchants": ["costco"], "rate": 2, "note": "Costco and Costco.com." }
+      ],
+      "portalRates": [],
+      "choices": [],
+      "note": "Requires a Costco membership. Rewards paid once a year as a certificate.",
+      "sourceURL": "https://www.citi.com/credit-cards/citi-costco-anywhere-visa-credit-card",
+      "checkedOn": "2026-12-01"
+    },
+    "citi_aadvantage_platinum_select": {
+      "annualFee": 99,
+      "baseRate": 1,
+      "categoryRates": [
+        { "category": "dining", "rate": 2, "note": "Restaurants, incl. takeout." },
+        { "category": "gas", "rate": 2 }
+      ],
+      "merchantRates": [
+        { "merchants": ["american_airlines"], "rate": 2, "note": "Purchases made directly with American Airlines." }
+      ],
+      "portalRates": [],
+      "choices": [],
+      "note": "$0 intro annual fee the first year, then $99.",
+      "sourceURL": "https://www.citi.com/credit-cards/citi-aadvantage-platinum-elite-credit-card",
+      "extraSourceURLs": ["https://www.citi.com/credit-cards/compare/view-all-credit-cards"],
+      "checkedOn": "2026-12-01"
+    },
+    "capital_one_venture_x": {
+      "annualFee": 395,
+      "baseRate": 2,
+      "categoryRates": [],
+      "merchantRates": [],
+      "portalRates": [
+        { "portal": "Capital One Travel", "categories": ["hotels", "car_rental"], "rate": 10 },
+        { "portal": "Capital One Travel", "categories": ["airfare"], "rate": 5, "note": "Flights and vacation rentals." },
+        { "portal": "Capital One Entertainment", "categories": ["entertainment"], "rate": 5 }
+      ],
+      "choices": [],
+      "subtitle": "$395 fee · 2x on everything",
+      "sourceURL": "https://www.capitalone.com/credit-cards/venture-x/",
+      "checkedOn": "2026-12-01"
+    },
+    "capital_one_venture": {
+      "annualFee": 95,
+      "baseRate": 2,
+      "categoryRates": [],
+      "merchantRates": [],
+      "portalRates": [
+        { "portal": "Capital One Travel", "categories": ["hotels", "car_rental"], "rate": 5, "note": "Hotels, vacation rentals and rental cars." },
+        { "portal": "Capital One Entertainment", "categories": ["entertainment"], "rate": 5 }
+      ],
+      "choices": [],
+      "subtitle": "$95 fee · 2x on everything",
+      "sourceURL": "https://www.capitalone.com/credit-cards/venture/",
+      "checkedOn": "2026-12-01"
+    },
+    "capital_one_savor": {
+      "annualFee": 0,
+      "baseRate": 1,
+      "categoryRates": [
+        { "category": "dining", "rate": 3 },
+        { "category": "entertainment", "rate": 3 },
+        { "category": "streaming", "rate": 3, "conditions": ["select_merchants"], "note": "Popular streaming services." },
+        { "category": "groceries", "rate": 3, "note": "Excludes superstores (Walmart, Target) and wholesale clubs." }
+      ],
+      "merchantRates": [],
+      "portalRates": [
+        { "portal": "Capital One Travel", "categories": ["hotels", "car_rental"], "rate": 5 },
+        { "portal": "Capital One Entertainment", "categories": ["entertainment"], "rate": 8 }
+      ],
+      "choices": [],
+      "subtitle": "3% dining, entertainment, streaming & groceries",
+      "sourceURL": "https://www.capitalone.com/credit-cards/savor/",
+      "checkedOn": "2026-12-01"
+    },
+    "capital_one_quicksilver": {
+      "annualFee": 0,
+      "baseRate": 1.5,
+      "categoryRates": [],
+      "merchantRates": [],
+      "portalRates": [
+        { "portal": "Capital One Travel", "categories": ["hotels", "car_rental"], "rate": 5, "note": "Hotels, vacation rentals and rental cars." },
+        { "portal": "Capital One Entertainment", "categories": ["entertainment"], "rate": 5 }
+      ],
+      "choices": [],
+      "subtitle": "1.5% back on everything",
+      "sourceURL": "https://www.capitalone.com/credit-cards/quicksilver/",
+      "checkedOn": "2026-12-01"
+    },
+    "discover_it_cash_back": {
+      "annualFee": 0,
+      "baseRate": 1,
+      "categoryRates": [],
+      "merchantRates": [],
+      "portalRates": [],
+      "choices": [],
+      "firstYear": { "payout": "year_end", "days": 365 },
+      "note": "Discover matches all cash back earned in your first year.",
+      "sourceURL": "https://www.discover.com/credit-cards/cash-back/it-card.html",
+      "extraSourceURLs": ["https://www.discover.com/credit-cards/cash-back/cashback-calendar.html"],
+      "checkedOn": "2026-12-01"
+    },
+    "discover_it_miles": {
+      "annualFee": 0,
+      "baseRate": 1.5,
+      "categoryRates": [],
+      "merchantRates": [],
+      "portalRates": [],
+      "choices": [],
+      "firstYear": { "payout": "year_end", "days": 365 },
+      "note": "Discover matches all miles earned in your first year.",
+      "sourceURL": "https://www.discover.com/credit-cards/travel/",
+      "checkedOn": "2026-12-01"
+    },
+    "bofa_customized_cash": {
+      "annualFee": 0,
+      "baseRate": 1,
+      "categoryRates": [
+        { "category": "groceries", "rate": 2, "cap": { "amount": 2500, "period": "quarter", "rateAfter": 1, "sharedWith": ["wholesale_clubs", "choice:choice_3pct"] } },
+        { "category": "wholesale_clubs", "rate": 2, "cap": { "amount": 2500, "period": "quarter", "rateAfter": 1, "sharedWith": ["groceries", "choice:choice_3pct"] } }
+      ],
+      "merchantRates": [],
+      "portalRates": [],
+      "choices": [
+        { "id": "choice_3pct", "mode": "user_choice", "rate": 3, "pick": 1, "options": ["gas", "ev_charging", "online_retail", "dining", "travel", "drugstores", "home_improvement"], "defaultPick": ["gas"], "cap": { "amount": 2500, "period": "quarter", "rateAfter": 1, "sharedWith": ["groceries", "wholesale_clubs"] }, "note": "Choose one category; you can change it once a month. Gas and EV charging are one choice; online shopping includes cable, internet, phone and streaming." }
+      ],
+      "firstYear": { "payout": "as_you_go", "days": 365, "rate": 6, "choiceId": "choice_3pct", "openedFrom": "2025-06-01" },
+      "sourceURL": "https://www.bankofamerica.com/credit-cards/products/cash-back-credit-card/",
+      "checkedOn": "2026-12-01"
+    },
+    "bofa_unlimited_cash": {
+      "annualFee": 0,
+      "baseRate": 1.5,
+      "categoryRates": [],
+      "merchantRates": [],
+      "portalRates": [],
+      "choices": [],
+      "firstYear": { "payout": "as_you_go", "days": 365, "rate": 2, "openedFrom": "2025-06-01", "openedThrough": "2026-07-13" },
+      "subtitle": "1.5% cash back on everything",
+      "note": "Preferred Rewards members earn more.",
+      "sourceURL": "https://www.bankofamerica.com/credit-cards/products/unlimited-cash-back-credit-card/",
+      "checkedOn": "2026-12-01"
+    },
+    "bofa_travel_rewards": {
+      "annualFee": 0,
+      "baseRate": 1.5,
+      "categoryRates": [],
+      "merchantRates": [],
+      "portalRates": [],
+      "choices": [],
+      "subtitle": "1.5 points per $1 on everything",
+      "note": "Preferred Rewards members earn more.",
+      "sourceURL": "https://www.bankofamerica.com/credit-cards/products/travel-rewards-credit-card/",
+      "checkedOn": "2026-12-01"
+    },
+    "wells_fargo_active_cash": {
+      "annualFee": 0,
+      "baseRate": 2,
+      "categoryRates": [],
+      "merchantRates": [],
+      "portalRates": [],
+      "choices": [],
+      "sourceURL": "https://creditcards.wellsfargo.com/active-cash-credit-card/",
+      "checkedOn": "2026-12-01"
+    },
+    "wells_fargo_autograph": {
+      "annualFee": 0,
+      "baseRate": 1,
+      "categoryRates": [
+        { "category": "dining", "rate": 3 },
+        { "category": "travel", "rate": 3 },
+        { "category": "gas", "rate": 3 },
+        { "category": "ev_charging", "rate": 3 },
+        { "category": "transit", "rate": 3 },
+        { "category": "streaming", "rate": 3, "conditions": ["select_merchants"], "note": "Popular streaming services." },
+        { "category": "phone_plans", "rate": 3 }
+      ],
+      "merchantRates": [],
+      "portalRates": [],
+      "choices": [],
+      "sourceURL": "https://creditcards.wellsfargo.com/autograph-visa-credit-card/",
+      "checkedOn": "2026-12-01"
+    },
+    "us_bank_altitude_go": {
+      "annualFee": 0,
+      "baseRate": 1,
+      "categoryRates": [
+        { "category": "dining", "rate": 4, "cap": { "amount": 2000, "period": "quarter", "rateAfter": 1 }, "note": "Restaurants, incl. takeout and delivery." },
+        { "category": "groceries", "rate": 2, "note": "Excludes discount stores, supercenters and wholesale clubs (1x)." },
+        { "category": "gas", "rate": 2, "note": "Excludes discount stores, supercenters and wholesale clubs (1x)." },
+        { "category": "ev_charging", "rate": 2 },
+        { "category": "streaming", "rate": 2, "conditions": ["select_merchants"] }
+      ],
+      "merchantRates": [],
+      "portalRates": [],
+      "choices": [],
+      "sourceURL": "https://www.usbank.com/credit-cards/altitude-go-visa-signature-credit-card.html",
+      "checkedOn": "2026-12-01"
+    },
+    "us_bank_cash_plus": {
+      "annualFee": 0,
+      "baseRate": 1,
+      "categoryRates": [],
+      "merchantRates": [],
+      "portalRates": [
+        { "portal": "U.S. Bank Rewards Travel Center", "categories": ["travel"], "rate": 5, "note": "Prepaid flights, hotels and car rentals." }
+      ],
+      "choices": [
+        { "id": "choice_5pct", "mode": "user_choice", "rate": 5, "pick": 2, "options": ["utilities", "streaming", "phone_plans", "entertainment", "transit", "fitness", "dining"], "defaultPick": [], "cap": { "amount": 2000, "period": "quarter", "rateAfter": 1 }, "note": "Choose two categories each quarter; enrollment required. Here, 'dining' means fast food only." },
+        { "id": "choice_2pct", "mode": "user_choice", "rate": 2, "pick": 1, "options": ["gas", "groceries", "dining"], "defaultPick": [], "cap": null, "note": "Choose one each quarter: groceries, restaurants, or gas and EV charging. Groceries and gas exclude discount stores, supercenters and wholesale clubs." }
+      ],
+      "sourceURL": "https://www.usbank.com/credit-cards/cash-plus-visa-signature-credit-card.html",
+      "checkedOn": "2026-12-01"
+    },
+    "apple_card": {
+      "annualFee": 0,
+      "baseRate": 2,
+      "baseRateConditions": ["apple_pay_only"],
+      "categoryRates": [],
+      "merchantRates": [
+        { "merchants": ["apple"], "rate": 3, "conditions": ["apple_pay_only"], "note": "Purchases made directly from Apple." },
+        { "merchants": ["ace_hardware", "chargepoint", "duane_reade", "exxon_mobil", "nike", "uber", "uber_eats", "walgreens"], "rate": 3, "conditions": ["apple_pay_only"] },
+        { "merchants": ["hertz"], "rate": 3, "conditions": ["apple_pay_only", "booked_direct"], "note": "In the Hertz app or on hertz.com, at corporate locations." }
+      ],
+      "portalRates": [],
+      "choices": [],
+      "note": "2% with Apple Pay, 1% with the titanium card or card number.",
+      "sourceURL": "https://www.apple.com/apple-card/",
+      "extraSourceURLs": ["https://support.apple.com/en-us/120400"],
+      "checkedOn": "2026-12-01"
+    }
+  }
+}

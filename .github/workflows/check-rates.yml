@@ -1,0 +1,31 @@
+name: Check rates.json
+
+# Runs when the file changes, and once a month a few days after the monthly rate check. Not daily.
+# A failed run makes GitHub email the repo owner.
+on:
+  push:
+    paths: ["rates.json", "rates-reference.json", "scripts/check_rates.py", ".github/workflows/check-rates.yml"]
+  schedule:
+    # The 8th: the check on the 5th must have looked at every card, and the public file must load.
+    - cron: "0 15 8 * *"
+  workflow_dispatch:
+    inputs:
+      today:
+        description: "Pretend it's this date (YYYY-MM-DD), to test the alert"
+        required: false
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+      - name: Format of the committed file
+        run: python3 scripts/check_rates.py rates.json
+      - name: Public file the app downloads, and every card checked this month
+        if: github.event_name != 'push'
+        env:
+          TODAY: ${{ github.event.inputs.today }}
+        run: |
+          python3 scripts/check_rates.py --fresh ${TODAY:+--today "$TODAY"} \
+            --url https://raw.githubusercontent.com/i-york/cardapt-data/main/rates.json

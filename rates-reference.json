@@ -1,0 +1,351 @@
+{
+ "categories": [
+  "dining",
+  "groceries",
+  "gas",
+  "ev_charging",
+  "travel",
+  "airfare",
+  "hotels",
+  "car_rental",
+  "transit",
+  "streaming",
+  "drugstores",
+  "online_retail",
+  "wholesale_clubs",
+  "superstores",
+  "home_improvement",
+  "entertainment",
+  "phone_plans",
+  "utilities",
+  "fitness",
+  "other"
+ ],
+ "conditions": [
+  "us_only",
+  "online_only",
+  "booked_direct",
+  "requires_membership",
+  "select_merchants",
+  "apple_pay_only"
+ ],
+ "cards": {
+  "amex_gold": {
+   "name": "American Express Gold Card",
+   "issuer": "American Express",
+   "rewards": "points",
+   "choices": []
+  },
+  "amex_platinum": {
+   "name": "The Platinum Card from American Express",
+   "issuer": "American Express",
+   "rewards": "points",
+   "choices": []
+  },
+  "amex_blue_cash_preferred": {
+   "name": "Blue Cash Preferred Card from American Express",
+   "issuer": "American Express",
+   "rewards": "cash",
+   "choices": []
+  },
+  "amex_blue_cash_everyday": {
+   "name": "Blue Cash Everyday Card from American Express",
+   "issuer": "American Express",
+   "rewards": "cash",
+   "choices": []
+  },
+  "amex_delta_gold": {
+   "name": "Delta SkyMiles Gold American Express Card",
+   "issuer": "American Express",
+   "rewards": "points",
+   "choices": []
+  },
+  "amex_hilton_honors": {
+   "name": "Hilton Honors American Express Card",
+   "issuer": "American Express",
+   "rewards": "points",
+   "choices": []
+  },
+  "amex_hilton_surpass": {
+   "name": "Hilton Honors American Express Surpass Card",
+   "issuer": "American Express",
+   "rewards": "points",
+   "choices": []
+  },
+  "chase_sapphire_preferred": {
+   "name": "Chase Sapphire Preferred Card",
+   "issuer": "Chase",
+   "rewards": "points",
+   "choices": []
+  },
+  "chase_sapphire_reserve": {
+   "name": "Chase Sapphire Reserve",
+   "issuer": "Chase",
+   "rewards": "points",
+   "choices": []
+  },
+  "chase_freedom_unlimited": {
+   "name": "Chase Freedom Unlimited",
+   "issuer": "Chase",
+   "rewards": "points",
+   "choices": []
+  },
+  "chase_freedom_flex": {
+   "name": "Chase Freedom Flex",
+   "issuer": "Chase",
+   "rewards": "points",
+   "choices": []
+  },
+  "chase_prime_visa": {
+   "name": "Prime Visa",
+   "issuer": "Chase",
+   "rewards": "cash",
+   "choices": []
+  },
+  "chase_amazon_visa": {
+   "name": "Amazon Visa",
+   "issuer": "Chase",
+   "rewards": "cash",
+   "choices": []
+  },
+  "chase_united_explorer": {
+   "name": "United Explorer Card",
+   "issuer": "Chase",
+   "rewards": "points",
+   "choices": []
+  },
+  "chase_southwest_plus": {
+   "name": "Southwest Rapid Rewards Plus Credit Card",
+   "issuer": "Chase",
+   "rewards": "points",
+   "choices": []
+  },
+  "chase_marriott_boundless": {
+   "name": "Marriott Bonvoy Boundless Credit Card",
+   "issuer": "Chase",
+   "rewards": "points",
+   "choices": []
+  },
+  "chase_ihg_premier": {
+   "name": "IHG One Rewards Premier Credit Card",
+   "issuer": "Chase",
+   "rewards": "points",
+   "choices": []
+  },
+  "chase_world_of_hyatt": {
+   "name": "World of Hyatt Credit Card",
+   "issuer": "Chase",
+   "rewards": "points",
+   "choices": []
+  },
+  "citi_double_cash": {
+   "name": "Citi Double Cash Card",
+   "issuer": "Citi",
+   "rewards": "cash",
+   "choices": []
+  },
+  "citi_custom_cash": {
+   "name": "Citi Custom Cash Card",
+   "issuer": "Citi",
+   "rewards": "cash",
+   "choices": [
+    "top_category"
+   ]
+  },
+  "citi_strata_premier": {
+   "name": "Citi Strata Premier Card",
+   "issuer": "Citi",
+   "rewards": "points",
+   "choices": []
+  },
+  "citi_costco_anywhere": {
+   "name": "Costco Anywhere Visa Card by Citi",
+   "issuer": "Citi",
+   "rewards": "cash",
+   "choices": []
+  },
+  "citi_aadvantage_platinum_select": {
+   "name": "Citi / AAdvantage Platinum Select World Elite Mastercard",
+   "issuer": "Citi",
+   "rewards": "points",
+   "choices": []
+  },
+  "capital_one_venture_x": {
+   "name": "Capital One Venture X Rewards Credit Card",
+   "issuer": "Capital One",
+   "rewards": "points",
+   "choices": []
+  },
+  "capital_one_venture": {
+   "name": "Capital One Venture Rewards Credit Card",
+   "issuer": "Capital One",
+   "rewards": "points",
+   "choices": []
+  },
+  "capital_one_savor": {
+   "name": "Capital One Savor Cash Rewards Credit Card",
+   "issuer": "Capital One",
+   "rewards": "cash",
+   "choices": []
+  },
+  "capital_one_quicksilver": {
+   "name": "Capital One Quicksilver Cash Rewards Credit Card",
+   "issuer": "Capital One",
+   "rewards": "cash",
+   "choices": []
+  },
+  "discover_it_cash_back": {
+   "name": "Discover it Cash Back",
+   "issuer": "Discover",
+   "rewards": "cash",
+   "choices": []
+  },
+  "discover_it_miles": {
+   "name": "Discover it Miles",
+   "issuer": "Discover",
+   "rewards": "points",
+   "choices": []
+  },
+  "bofa_customized_cash": {
+   "name": "Bank of America Customized Cash Rewards Credit Card",
+   "issuer": "Bank of America",
+   "rewards": "cash",
+   "choices": [
+    "choice_3pct"
+   ]
+  },
+  "bofa_unlimited_cash": {
+   "name": "Bank of America Unlimited Cash Rewards Credit Card",
+   "issuer": "Bank of America",
+   "rewards": "cash",
+   "choices": []
+  },
+  "bofa_travel_rewards": {
+   "name": "Bank of America Travel Rewards Credit Card",
+   "issuer": "Bank of America",
+   "rewards": "points",
+   "choices": []
+  },
+  "wells_fargo_active_cash": {
+   "name": "Wells Fargo Active Cash Card",
+   "issuer": "Wells Fargo",
+   "rewards": "cash",
+   "choices": []
+  },
+  "wells_fargo_autograph": {
+   "name": "Wells Fargo Autograph Card",
+   "issuer": "Wells Fargo",
+   "rewards": "points",
+   "choices": []
+  },
+  "us_bank_altitude_go": {
+   "name": "U.S. Bank Altitude Go Visa Signature Card",
+   "issuer": "U.S. Bank",
+   "rewards": "points",
+   "choices": []
+  },
+  "us_bank_cash_plus": {
+   "name": "U.S. Bank Cash+ Visa Signature Card",
+   "issuer": "U.S. Bank",
+   "rewards": "cash",
+   "choices": [
+    "choice_5pct",
+    "choice_2pct"
+   ]
+  },
+  "apple_card": {
+   "name": "Apple Card",
+   "issuer": "Apple / Goldman Sachs",
+   "rewards": "cash",
+   "choices": []
+  }
+ },
+ "merchants": {
+  "walmart": "Walmart",
+  "target": "Target",
+  "meijer": "Meijer",
+  "fred_meyer": "Fred Meyer",
+  "costco": "Costco",
+  "sams_club": "Sam's Club",
+  "bjs": "BJ's Wholesale Club",
+  "costco_gas": "Costco Gasoline",
+  "sams_club_fuel": "Sam's Club Fuel",
+  "bjs_gas": "BJ's Gas",
+  "exxon_mobil": "Exxon",
+  "shell": "Shell",
+  "chevron": "Chevron",
+  "bp": "BP",
+  "sunoco": "Sunoco",
+  "marathon": "Marathon",
+  "speedway": "Speedway",
+  "circle_k": "Circle K",
+  "valero": "Valero",
+  "citgo": "Citgo",
+  "phillips_66": "Phillips 66",
+  "arco": "ARCO",
+  "wawa": "Wawa",
+  "sheetz": "Sheetz",
+  "quiktrip": "QuikTrip",
+  "racetrac": "RaceTrac",
+  "caseys": "Casey's",
+  "chargepoint": "ChargePoint",
+  "whole_foods_market": "Whole Foods Market",
+  "amazon_fresh": "Amazon Fresh",
+  "kroger": "Kroger",
+  "safeway": "Safeway",
+  "albertsons": "Albertsons",
+  "publix": "Publix",
+  "heb": "H-E-B",
+  "trader_joes": "Trader Joe's",
+  "aldi": "Aldi",
+  "wegmans": "Wegmans",
+  "sprouts": "Sprouts Farmers Market",
+  "food_lion": "Food Lion",
+  "key_food": "Key Food",
+  "stop_and_shop": "Stop & Shop",
+  "giant": "Giant",
+  "instacart": "Instacart",
+  "cvs": "CVS",
+  "walgreens": "Walgreens",
+  "rite_aid": "Rite Aid",
+  "home_depot": "The Home Depot",
+  "lowes": "Lowe's",
+  "menards": "Menards",
+  "ace_hardware": "Ace Hardware",
+  "duane_reade": "Duane Reade",
+  "starbucks": "Starbucks",
+  "dunkin": "Dunkin'",
+  "mcdonalds": "McDonald's",
+  "chipotle": "Chipotle",
+  "uber_eats": "Uber Eats",
+  "doordash": "DoorDash",
+  "grubhub": "Grubhub",
+  "apple": "Apple Store",
+  "nike": "Nike",
+  "delta": "Delta Air Lines",
+  "united": "United Airlines",
+  "american_airlines": "American Airlines",
+  "southwest": "Southwest Airlines",
+  "marriott": "Marriott",
+  "hilton": "Hilton",
+  "hyatt": "Hyatt",
+  "ihg": "IHG",
+  "hertz": "Hertz",
+  "uber": "Uber",
+  "lyft": "Lyft",
+  "amazon": "Amazon",
+  "ebay": "eBay",
+  "etsy": "Etsy",
+  "wayfair": "Wayfair",
+  "chewy": "Chewy",
+  "best_buy": "Best Buy",
+  "macys": "Macy's",
+  "sephora": "Sephora",
+  "ulta": "Ulta Beauty",
+  "expedia": "Expedia",
+  "booking_com": "Booking.com",
+  "airbnb": "Airbnb",
+  "netflix": "Netflix",
+  "spotify": "Spotify"
+ }
+}
