@@ -28,11 +28,13 @@
       ],
       "merchantRates": [],
       "portalRates": [
-        { "portal": "AmexTravel.com", "categories": ["hotels"], "rate": 5, "note": "Prepaid hotels, incl. Fine Hotels + Resorts and The Hotel Collection." }
+        { "portal": "AmexTravel.com", "categories": ["hotels"], "rate": 5, "note": "Prepaid hotels (incl. Fine Hotels + Resorts, The Hotel Collection) and Airbnb stays." },
+        { "portal": "AmexTravel.com", "categories": ["car_rental"], "rate": 2, "note": "Prepaid car rentals and cruises." }
       ],
       "choices": [],
       "subtitle": "$895 fee · 5x flights",
       "sourceURL": "https://www.americanexpress.com/us/credit-cards/card/platinum/",
+      "extraSourceURLs": ["https://www.americanexpress.com/en-us/travel/"],
       "checkedOn": "2026-12-22"
     },
     "amex_blue_cash_preferred": {
@@ -132,7 +134,8 @@
       ],
       "merchantRates": [
         { "merchants": ["lyft"], "rate": 5, "onOffers": true, "note": "Limited-time offer." },
-        { "merchants": ["airbnb"], "rate": 3, "note": "Includes Vrbo." }
+        { "merchants": ["airbnb"], "rate": 3, "note": "Includes Vrbo." },
+        { "merchants": ["peloton"], "rate": 5, "onOffers": true, "minPurchase": 150, "note": "Equipment and accessories over $150, up to $5,000 total. Memberships and apparel earn 1x." }
       ],
       "portalRates": [
         { "portal": "Chase Travel", "categories": ["travel"], "rate": 5 }
@@ -152,7 +155,8 @@
         { "category": "dining", "rate": 3, "note": "Restaurants worldwide." }
       ],
       "merchantRates": [
-        { "merchants": ["lyft"], "rate": 5, "onOffers": true, "note": "Lyft rides. Limited-time offer. Taxis, trains and parking earn 1x." }
+        { "merchants": ["lyft"], "rate": 5, "onOffers": true, "note": "Lyft rides. Limited-time offer. Taxis, trains and parking earn 1x." },
+        { "merchants": ["peloton"], "rate": 10, "onOffers": true, "minPurchase": 150, "note": "Equipment and accessories over $150, up to $5,000 total. Memberships and apparel earn 1x." }
       ],
       "portalRates": [
         { "portal": "Chase Travel", "categories": ["travel"], "rate": 8, "note": "Incl. The Edit hotels." }
@@ -189,7 +193,9 @@
         { "category": "dining", "rate": 3, "note": "Restaurants, incl. takeout and delivery." },
         { "category": "drugstores", "rate": 3 }
       ],
-      "merchantRates": [],
+      "merchantRates": [
+        { "merchants": ["lyft"], "rate": 2, "onOffers": true, "note": "Rides bought in the Lyft app. Limited-time offer." }
+      ],
       "portalRates": [
         { "portal": "Chase Travel", "categories": ["travel"], "rate": 5 }
       ],
@@ -526,11 +532,14 @@
       "baseRate": 1.5,
       "categoryRates": [],
       "merchantRates": [],
-      "portalRates": [],
+      "portalRates": [
+        { "portal": "BofA Travel", "categories": ["travel"], "rate": 3 }
+      ],
       "choices": [],
       "subtitle": "1.5 points per $1 on everything",
       "note": "Preferred Rewards members earn more.",
       "sourceURL": "https://www.bankofamerica.com/credit-cards/products/travel-rewards-credit-card/",
+      "extraSourceURLs": ["https://www.bankofamerica.com/credit-cards/promo-rate-purchases-credit-cards/"],
       "checkedOn": "2026-12-22"
     },
     "wells_fargo_active_cash": {

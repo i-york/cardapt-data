@@ -33,7 +33,9 @@ time, or a second page of the same bank, and confirm it says the same.
 ## 3. Edit `rates.json`
 - Use the fields the file already uses, in the same one-rate-per-line style. `rate` is points or percent per $1. `cap` = {amount,
   period: year|quarter|month|billing_cycle, rateAfter, optional sharedWith}. Rates booked through a bank's travel portal go in
-  `portalRates`, not `categoryRates`.
+  `portalRates`, not `categoryRates`. A store rate that needs a purchase over some amount (Peloton equipment over $150) has
+  `minPurchase` and a `note` saying what it covers; the app shows that note with the rate.
+- When a rate's stated end date has passed and the bank no longer shows it, remove the rate and report it as a change.
 - Never add or remove a card or a `choices` id: the app needs an update for that. Report it.
 - A higher rate for new accounts goes in `firstYear`: {"payout": "as_you_go", "days": N, "rate": the total rate, "choiceId" if it
   raises a choice, "openedFrom"/"openedThrough" dates if the terms limit who gets it}. It can only raise the base rate or one

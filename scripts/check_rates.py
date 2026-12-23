@@ -26,7 +26,7 @@ TOP = {"annualFee", "baseRate", "baseRateConditions", "categoryRates", "merchant
 REQUIRED = {"annualFee", "baseRate", "categoryRates", "merchantRates", "portalRates", "choices", "sourceURL", "checkedOn"}
 KEYS = {
     "categoryRates": {"category", "rate", "conditions", "cap", "note", "verified"},
-    "merchantRates": {"merchants", "rate", "conditions", "cap", "note", "verified", "onOffers"},
+    "merchantRates": {"merchants", "rate", "conditions", "cap", "note", "verified", "onOffers", "minPurchase"},
     "portalRates": {"portal", "categories", "rate", "note", "verified"},
     "choices": {"id", "mode", "rate", "pick", "options", "defaultPick", "cap", "note"},
 }
@@ -101,6 +101,8 @@ def check_card(card_id, card, today):
                 subset([entry["category"]], CATEGORIES, f"{where} category")
             if kind == "merchantRates":
                 subset(entry["merchants"], MERCHANTS, f"{where} merchants")
+                if "minPurchase" in entry and (not is_number(entry["minPurchase"]) or entry["minPurchase"] <= 0 or not entry.get("note")):
+                    say(f"{where}: minPurchase must be above 0, with a note saying what the rate covers")
             if kind == "portalRates":
                 text(entry["portal"], f"{where} portal")
                 subset(entry["categories"], CATEGORIES, f"{where} categories")
